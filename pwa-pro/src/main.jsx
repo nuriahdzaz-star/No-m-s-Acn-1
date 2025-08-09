@@ -1,0 +1,1 @@
+import React from 'react'; import {createRoot} from 'react-dom/client'; const r=createRoot(document.getElementById('root')); r.render(React.createElement('div',null,'Dermabia PWA PRO – placeholder'));
